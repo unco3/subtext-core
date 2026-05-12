@@ -136,7 +136,7 @@ import { encrypt, decrypt }         from "subtext-core"; // AES-GCM
 ## 動作要件
 
 - ブラウザ: Chrome 87+、Safari 16.4+、Firefox 125+
-- Node.js: 18+
+- Node.js: 20+
 - ランタイム依存ゼロ
 
 （Firefox 125+ はカバーテキストの grapheme cluster を保つために使用する `Intl.Segmenter` のための要件です。）

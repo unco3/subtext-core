@@ -14,7 +14,8 @@
  * The version byte is independent of the outer subtext format version: KDF
  * parameters can evolve without bumping the framing format.
  *
- * All operations use the Web Crypto API (browser + Node.js 18+).
+ * All operations use the Web Crypto API (browser + Node.js 20+).
+ * Node 18 lacks `globalThis.crypto` and is no longer supported.
  */
 
 import { SubtextError } from "./error.js";

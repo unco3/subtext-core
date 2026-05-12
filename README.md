@@ -136,7 +136,7 @@ import { encrypt, decrypt }         from "subtext-core"; // AES-GCM
 ## Requirements
 
 - Browser: Chrome 87+, Safari 16.4+, Firefox 125+
-- Node.js: 18+
+- Node.js: 20+
 - Zero runtime dependencies
 
 (Firefox 125+ is required for `Intl.Segmenter`, used to keep grapheme clusters intact in cover text.)
