@@ -1,0 +1,45 @@
+{
+  "name": "subtext-core",
+  "version": "0.1.0",
+  "description": "Embed arbitrary data in Unicode Variation Selectors — invisible, copy-paste-safe.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "sideEffects": false,
+  "files": ["dist", "README.md", "README-ja.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "pretest": "npm run build",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "steganography",
+    "unicode",
+    "variation-selector",
+    "invisible",
+    "encoding"
+  ],
+  "author": "unco3",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unco3/subtext-core.git"
+  },
+  "bugs": {
+    "url": "https://github.com/unco3/subtext-core/issues"
+  },
+  "homepage": "https://github.com/unco3/subtext-core#readme",
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
